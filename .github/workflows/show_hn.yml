@@ -35,6 +35,7 @@ jobs:
         working-directory: ${{ github.workspace }}
 
       - name: Commit and push if it changed
+        if: github.ref == 'refs/heads/main'
         run: |-
           git config user.name "Automated"
           git config user.email "actions@users.noreply.github.com"
